@@ -1,4 +1,4 @@
-### Overview of the Game
-### Purpose
-### User Manual
-### Developer Manual
+Overview of the Game
+Purpose
+User Manual
+Developer Manual
