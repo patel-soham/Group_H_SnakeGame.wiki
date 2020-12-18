@@ -1,1 +1,1 @@
-Welcome to the Group_H_SnakeGame wiki!
+# Welcome to "Snake Game"!
