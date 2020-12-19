@@ -1,0 +1,1 @@
+Our game is intended to provide entertainment to the Player and is also User-friendly.
