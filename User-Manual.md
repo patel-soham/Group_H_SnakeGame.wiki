@@ -1,4 +1,4 @@
-Our project 'Snakes and Ladders' can be run on only in **Windows** operating system through **Code::Blocks** IDE.
+Our project 'Snake Game' can be run on only in **Windows** operating system through **Code::Blocks** IDE.
 
 In order to install the Code::Blocks IDE as well as the MinGW compiler, you have to visit http://www.codeblocks.org/downloads/26 and download the “codeblocks-20.03mingw-setup.exe” file.
 
