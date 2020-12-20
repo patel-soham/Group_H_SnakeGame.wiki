@@ -21,4 +21,4 @@ File and Folder Structure Organization:
 * main.exe
 * data.txt
 
-For detailed information about Developer Manual please refer [Developer Manual](.com)
+For detailed information about Developer Manual please refer [Developer Manual](https://github.com/patel-soham/Group_H_SnakeGame/blob/adi_dev/doc/Developer%20Manual.pdf)
