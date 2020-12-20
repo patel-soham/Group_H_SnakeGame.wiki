@@ -5,7 +5,7 @@ In order to install the Code::Blocks IDE as well as the MinGW compiler, you have
 ### Downloading Game
 1. Install Git (user can use Git bash or any other software of choice to clone the project).
 
-2. Create a new folder for the project. Right click inside the folder and open a gitbash there. Right Click +” Git Bashhere”.
+2. Create a new folder for the project. Right click inside the folder and open a gitbash there. Right Click +” GitBashHere”.
 
 3. Type the following command in the git terminal: 
 Git clone https://github.com/patel-soham/Group_H_SnakeGame
