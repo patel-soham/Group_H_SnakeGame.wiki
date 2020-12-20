@@ -13,7 +13,7 @@ File and Folder Structure Organization:
 **3.** include: It contains all the header files included in the project.
 * snake.h
 
-**4.** obj: This folder has all the object files generated using make file.
+**4.** build: This folder has all the object files generated using make file.
 * snake.o
 
 **5.** src: It has following files:
