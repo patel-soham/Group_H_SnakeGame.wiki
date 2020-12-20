@@ -14,4 +14,4 @@ Git clone https://github.com/patel-soham/Group_H_SnakeGame
 
 Go to the link https://github.com/patel-soham/Group_H_SnakeGame and click on Clone or Download. The downloading of the zip file of the software will be started.
 
-The detailed information about how to play the game can be found in [User Manual](.com).
+The detailed information about how to play the game can be found in [User Manual](https://github.com/patel-soham/Group_H_SnakeGame/blob/adi_dev/doc/User%20Manual.pdf).
